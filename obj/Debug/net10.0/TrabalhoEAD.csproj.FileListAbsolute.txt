@@ -1,0 +1,14 @@
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\bin\Debug\net10.0\TrabalhoEAD.exe
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\bin\Debug\net10.0\TrabalhoEAD.deps.json
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\bin\Debug\net10.0\TrabalhoEAD.runtimeconfig.json
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\bin\Debug\net10.0\TrabalhoEAD.dll
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\bin\Debug\net10.0\TrabalhoEAD.pdb
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\obj\Debug\net10.0\TrabalhoEAD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\obj\Debug\net10.0\TrabalhoEAD.AssemblyInfoInputs.cache
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\obj\Debug\net10.0\TrabalhoEAD.AssemblyInfo.cs
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\obj\Debug\net10.0\TrabalhoEAD.csproj.CoreCompileInputs.cache
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\obj\Debug\net10.0\TrabalhoEAD.dll
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\obj\Debug\net10.0\refint\TrabalhoEAD.dll
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\obj\Debug\net10.0\TrabalhoEAD.pdb
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\obj\Debug\net10.0\TrabalhoEAD.genruntimeconfig.cache
+C:\Users\mathe\OneDrive\Documentos\TrabalhoEAD\obj\Debug\net10.0\ref\TrabalhoEAD.dll
